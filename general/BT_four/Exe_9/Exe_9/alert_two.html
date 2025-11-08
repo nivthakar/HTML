@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <title>Multiple Alerts</title>
+</head>
+<body>
+    <br><br>
+    <!-- First Alert -->
+    <div id="alertBox" class="alert bg-warning" role="alert" style="display: none;">
+        <h2>Good to see you!!</h2>
+    </div>
+
+    <!-- Second Alert -->
+    <div id="alertBox_one" class="alert bg-success" role="alert" style="display: none;">
+        <h2>Welcome back!</h2>
+    </div>
+
+    <!-- Buttons -->
+    <button onclick="showText();" class="btn bg-danger text-white">Click Here (Show Alert 1)</button>
+    <button onclick="showTxt();" class="btn bg-success text-white">Click Here (Show Alert 2)</button>
+
+    <script>
+        // Function to show the first alert
+        function showText() {
+            document.getElementById('alertBox').style.display = 'block';
+        }
+
+        // Function to show the second alert
+        function showTxt() {
+            document.getElementById('alertBox_one').style.display = 'block';
+        }
+    </script>
+	
+</body>
+</html>

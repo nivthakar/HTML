@@ -1,0 +1,23 @@
+body{
+	background-color:pink;
+}
+table{
+	background-color:purple;
+	color:white;
+	border-style:dotted; 
+	border-color:#D2691E;
+}
+th{
+	background-color:green;
+	font-size:25px;
+	text-align:center;
+	border-style:dotted;
+	border-color:#D2691E;
+}
+td{
+	
+	background-color:#7FFFD4;
+	font-size:25px;
+	border-style:dotted;
+	border-color:#D2691E;
+}

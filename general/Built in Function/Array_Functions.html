@@ -1,0 +1,28 @@
+<script>
+let arr = [1, 2, 3, 4, 5];
+
+arr.push(6); // Add to the end
+document.write("After push:", arr);
+document.write("<br>");
+
+arr.pop(); // Remove the last element
+document.write("After pop:", arr);
+document.write("<br>");
+
+arr.shift(); // Remove the first element
+document.write("After shift:", arr);
+document.write("<br>");
+
+arr.unshift(0); // Add to the start
+document.write("After unshift:", arr);
+document.write("<br>");
+
+let squared = arr.map(x => x * x); // Square each element
+document.write("Squared elements:", squared);
+document.write("<br>");
+
+let evens = arr.filter(x => x % 2 === 0); // Filter even numbers
+document.write("Even elements:", evens);
+document.write("<br>");
+
+</script>

@@ -1,0 +1,39 @@
+*{
+		
+}
+ul{
+	background-color:lightblue;
+}
+ol{
+	background-color:lightgreen;
+}
+
+#l2{
+	background-color:red;
+	color:yellow;
+	border-style:double;
+}
+article{
+	background-color:purple;
+}
+p{
+	text-align:justify;
+	font-style:italic;
+}
+table{
+	background-color:blue;	
+	color:white;
+	align:center;
+	border-style:double;
+	border-color:white;
+}
+td{
+	background-color:green;
+	padding:15px;
+}
+
+th{
+		background-color:yellow;
+		color:blue;
+		padding:15px;
+}

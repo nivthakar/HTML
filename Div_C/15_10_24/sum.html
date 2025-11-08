@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>HTML With jS</title>
+	<script>
+	function sum(){
+	
+		let num1=parseInt(document.getElementById("num1").value);
+		let num2=parseInt(document.getElementById("num2").value);
+		
+			document.write(num1+num2);
+		/*
+		alert(name);
+		alert(age);
+		*/
+		
+	}
+	
+	</script>
+</head>
+<body>
+	<form action="" method="POST">
+	<label>Enter Number one:-</label><br>
+	<input type="text" name="num1" id="num1" size="35"><br><br>
+	<label>Enter Number two:-</label><br>
+	<input type="text" name="num2" id="num2" size="35"><br><br>
+	<button onclick="sum();">Submit</button>
+	</form>
+</body>
+
+</html>
+
+
+<!--<script>
+
+
+let name=prompt("Enter your name:-");
+let age=prompt("Enter your age:-");
+
+	document.write("Your name is ",name," Your age is ",age);
+
+</script>-->

@@ -1,0 +1,54 @@
+body{
+	
+	height: 50px;
+	/*background-color:lightgray;
+	background-image: radial-gradient(red, yellow, green);
+	background-image: linear-gradient(red, yellow);
+	background-image: conic-gradient(red, yellow, green, blue, black);
+
+	background-image: linear-gradient(red, yellow,blue);*/	
+}
+a:link{
+	color:red;
+}
+a:visited{
+	color:green;
+}
+a:hover{
+	color:yellow;
+}
+a:active{
+	color:hotpink;
+}
+
+p::first-line {
+  color: #ff0000;
+  font-variant: small-caps;
+}
+
+
+label{
+   display: none;
+  background-color: purple;
+  color:white;
+  padding: 10px;
+
+}
+div:hover label{
+	display: block;
+}
+#d1{
+	background-color: lightgreen;
+	color:red;
+	padding:20px;
+	text-align: center;
+}
+
+#d1:hover{
+	background-color: pink;
+}
+.p1{
+
+	 color: black;
+     font-size: xx-large;
+}

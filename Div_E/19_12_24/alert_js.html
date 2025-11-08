@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="css/bootstrap.css">
+    <title>Bootstrap demo</title>
+  </head>
+  <body><br><br>
+		<button class="btn btn-primary" onclick="showtxt();">Click here</button>
+		<div class="alert bg-primary" role="alert" style="display:none;">
+			<h2>Hello Students!</h2>
+		</div>
+		<p id="alertbox"></p>
+		<script>
+			function showtxt(){
+					
+						document.getElementById("alertbox").style.display = 'block';
+			}
+		</script>
+  </body>
+  </html>

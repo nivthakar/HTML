@@ -1,0 +1,19 @@
+*{
+
+		background-color:skyblue; 
+	
+}
+table{
+		border-style: double;	
+	
+}
+tr{
+	border-style: dotted;
+}
+td{
+	border-style: double;
+}
+th{
+	
+	border-style: double;
+}

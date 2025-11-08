@@ -1,0 +1,25 @@
+*{
+	background-color:orange;
+	
+}
+h1{
+	color:white;
+}
+hr{
+	background-color:white;
+	
+}
+#d2{
+	background-color:red;
+	color:blue;
+	
+}
+.d3{
+	background-color:pink;
+	color:blue;
+}
+h2,h3,h4,h5,h6{
+	background-color:purple;
+	color:white;
+	font-size:25px;
+}

@@ -1,0 +1,24 @@
+<script>
+function check() {
+    let uname = document.getElementById("uname").value;
+    let password = document.getElementById("password").value;
+    
+    if (uname == "Niv" && password == "123") {
+        window.location.href = "home.html"; // Correct redirection
+        return false;  // Prevent form submission to avoid page refresh
+    } else {
+        alert("Invalid Username & password");
+        return false; // Prevent form submission on failure
+    }
+}
+</script>
+
+<html>
+<form action="" method="post" onsubmit="return check();">
+    <label>Username:-</label><br>
+    <input type="text" name="uname" id="uname"><br><br>
+    <label>Password:-</label><br>
+    <input type="password" name="password" id="password"><br><br>
+    <input type="submit" name="submit">
+</form>
+</html>

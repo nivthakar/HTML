@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <title>My Program</title>
+</head>
+<body><br><br>
+    <div id="alertBox" class="alert bg-warning" role="alert" style="display: none;">
+        <h2>Good to see you!!</h2>
+    </div>
+	
+	<div id="alertBox_one" class="alert bg-success" role="alert" style="display: none;">
+        <h2>Good to see you!!</h2>
+    </div>
+
+    <button onclick="showText();" class="btn bg-danger text-white">Click Here</button>
+    <button onclick="Txt();" class="btn bg-success text-white">Click Here</button>
+
+    <script>
+        function showText() {
+            // Display the alert box
+            document.getElementById('alertBox').style.-display = 'block';
+        }
+		function Txt(){
+		document.getElementById('alertBox_one').style.display = 'block';
+		}
+    </script>
+</body>
+</html>

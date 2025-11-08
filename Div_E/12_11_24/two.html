@@ -1,0 +1,24 @@
+<script>
+ // Initialize an empty 2D array
+  var rows = 3; // Number of rows
+  var cols = 3; // Number of columns
+  var insert2D = []; // Declare the 2D array
+  // Collect input from the user for each row and column
+  for (let i = 0; i < rows; i++) {
+  insert2D[i] = []; // Initialize each row as an empty array
+  for (let j = 0; j < cols; j++) {
+  // Ask for a number input and store it in the 2D array
+ insert2D[i][j] = prompt("Enter number for row " + (i+1) + ", column " + (j
++1));
+ }
+ }
+
+ // Output the 2D array elements
+	for (let i = 0; i < rows; i++) {
+   for (let j = 0; j < cols; j++) {
+   // Display each element of the 2D array
+   document.write(insert2D[i][j] + " ");
+ }
+  document.write("<br>"); // Line break for each row
+ }
+ </script>

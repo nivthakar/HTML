@@ -1,0 +1,13 @@
+.container-fluid{
+		border: 12px solid red;
+}
+.container{
+	border: 12px solid green;
+}
+.row{
+	
+	border: 12px solid red;
+}
+.col{
+	border: 12px solid red;
+}

@@ -1,0 +1,33 @@
+body{
+	/*background-color:orange;*/
+
+	background-image:url("img5.jpg");
+	background-repeat:no-repeat;
+	background-size:100%;
+}
+h2{
+	background-color:green;
+	color:white;
+	font-size:50px;
+	text-align:center;	
+}
+h1,h3,h4,h5,h6{
+	background-color:#FFD700;
+	color:#E0FFFF;
+	
+}
+.hq{
+	font-size:100px;
+	background-color:red;
+}
+#t1{
+	background-color:pink;
+	color:white;
+}
+p{
+	color:white;
+	font-size:20px;
+}
+#r1,#r2,#r3{
+	background-color:purple;
+}

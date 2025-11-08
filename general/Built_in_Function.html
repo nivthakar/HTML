@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Built-in Functions</title>
+</head>
+<body>
+    <script>
+ document.write("<h2>JavaScript Built-in Functions</h2>");
+
+        // String Functions
+		document.write("<h3>String Functions</h3>");
+		let str = "Hello, JavaScript!";
+		document.write("Original String: " + str + "<br>");
+		document.write("String Length: " + str.length + "<br>");
+		document.write("Uppercase: " + str.toUpperCase() + "<br>");
+		document.write("Substring (7-17): " + str.substring(7, 17) + "<br>");
+		document.write("Replace 'JavaScript' with 'World': " + str.replace("JavaScript", "World") + "<br>");
+
+        // Math Functions
+        document.write("<h3>Math Functions</h3>");
+        let num = 25.67;
+        document.write("Number: " + num + "<br>");
+        document.write("Round: " + Math.round(num) + "<br>");
+        document.write("Square Root of 16: " + Math.sqrt(16) + "<br>");
+        document.write("Random Number (0-100): " + Math.floor(Math.random() * 101) + "<br>");
+        document.write("Pi Value: " + Math.PI + "<br>");
+
+        // Array Functions
+        document.write("<h3>Array Functions</h3>");
+        let arr = ["Apple", "Banana", "Cherry"];
+        document.write("Original Arr	ay: " + arr + "<br>");
+        document.write("Length: " + arr.length + "<br>");
+        arr.push("Date"); // Add element
+        document.write("After Push (Add 'Date'): " + arr + "<br>");
+        arr.pop(); // Remove last element
+        document.write("After Pop (Remove Last): " + arr + "<br>");
+        document.write("Sorted Array: " + arr.sort() + "<br>");
+        document.write("Reversed Array: " + arr.reverse() + "<br>");
+
+        // Date Functions
+        document.write("<h3>Date Functions</h3>");
+        let date = new Date();
+        document.write("Current Date and Time: " + date + "<br>");
+        document.write("Year: " + date.getFullYear() + "<br>");
+        document.write("Month (0-based): " + date.getMonth() + "<br>");
+        document.write("Day of Month: " + date.getDate() + "<br>");
+        document.write("Hours: " + date.getHours() + "<br>");
+        document.write("Minutes: " + date.getMinutes() + "<br>");
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<html>
+<head>
+	<title>Home</title>
+	<script>
+	function check(){
+	
+		let uname=document.getElementById("uname").value;
+		let password=document.getElementById("password").value;
+		
+		if(uname==""){
+			alert("Please Enter your Username");
+			return false;
+			
+		}
+		else if(password=="")
+		{
+		
+			alert("Please Enter your Password");
+			return false;
+		}
+		else{
+		
+		if(uname=="Mayur"&&password=="1234"){
+		
+			window.location.href="home.html";
+			return false;
+		}
+		else{
+		
+				alert("Invalid Username & Password");
+				
+		
+		}
+	}
+	return true;
+		
+	}
+	</script>
+</head>
+<body>
+
+	<form action="" method="post" onsubmit="return check();">
+	<label>Username:-</label><br>
+	<input type="text" name="uname" id="uname" size="30"><br>
+	<label>Password:-</label><br>
+	<input type="password" name="password" id="password" size="30"><br><br>
+	<input type="submit" name="submit" value="Login">
+	</form>
+</body>
+</html>

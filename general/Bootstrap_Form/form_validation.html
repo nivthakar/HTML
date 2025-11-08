@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <title>html-form</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-4">
+                <form action="" method="post" class="form-group" novalidate id="myForm">
+                    <h1>Form</h1>
+
+                    <!-- Username Field -->
+                    <label class="form-label">Username</label><br>
+                    <input type="text" class="form-control mb-2" name="uname" required>
+                    <div class="invalid-feedback">
+                        Please provide a valid username.
+                    </div><br>
+
+                    <!-- Email Field -->
+                    <label class="form-label">Email</label><br>
+                    <input type="email" class="form-control mb-2" name="email" required>
+                    <div class="invalid-feedback">
+                        Please provide a valid email address.
+                    </div><br>
+
+                    <!-- Gender Field -->
+                    <label class="form-label">Gender</label><br>
+                    <input type="radio" name="gender" class="form-check-input" value="Male" required> Male
+                    <input type="radio" name="gender" class="form-check-input" value="Female" required> Female
+                    <div class="invalid-feedback">
+                        Please select a gender.
+                    </div><br><br>
+
+                    <!-- Hobby Field -->
+                    <label class="form-label">Hobby</label><br>
+                    <input type="checkbox" name="hobby" class="form-check-input" value="Cricket"> Cricket
+                    <input type="checkbox" name="hobby" class="form-check-input" value="Playing game"> Games
+                    <input type="checkbox" name="hobby" class="form-check-input" value="Reading"> Reading
+                    <input type="checkbox" name="hobby" class="form-check-input" value="Searching"> Searching<br><br>
+
+                    <!-- City Field -->
+                    <label class="form-label">City</label>
+                    <select name="city" class="form-control" required>
+                        <option value="" disabled selected>Select your City</option>
+                        <option value="Rajkot">Rajkot</option>
+                        <option value="Ahmedabad">Ahmedabad</option>
+                        <option value="Jamnagar">Jamnagar</option>
+                        <option value="Jetpur">Jetpur</option>
+                        <option value="Junagadh">Junagadh</option>
+                    </select>
+                    <div class="invalid-feedback">
+                        Please select a city.
+                    </div><br>
+
+                    <!-- Password Field -->
+                    <label class="form-label">Password</label><br>
+                    <input type="password" name="password" class="form-control mb-2" required>
+                    <div class="invalid-feedback">
+                        Please provide a valid password.
+                    </div><br>
+
+                    <!-- Submit and Reset Buttons -->
+                    <button class="btn bg-success text-white" type="submit">Submit</button>
+                    <button class="btn bg-danger text-white" type="reset">Reset</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.js"></script>
+    <script>
+        // JavaScript for form validation
+        (function () {
+            'use strict'
+
+            // Get the form element
+            var form = document.getElementById('myForm');
+
+            // If the form is invalid, add the 'was-validated' class
+            form.addEventListener('submit', function (event) {
+                if (!form.checkValidity()) {
+                    event.preventDefault()
+                    event.stopPropagation()
+                }
+
+                form.classList.add('was-validated');
+            }, false);
+        })();
+    </script>
+</body>
+
+</html>

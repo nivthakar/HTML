@@ -1,0 +1,11 @@
+.container-fluid{
+	border: solid black;
+}
+.row{
+	border: solid black;
+	border-color:blue;
+}
+.col{
+	border: solid black;
+	border-color:blue;	
+}

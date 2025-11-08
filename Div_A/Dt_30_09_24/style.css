@@ -1,0 +1,54 @@
+body{
+	/*background-color:black;*/
+	opacity:1;
+}
+
+h2{
+		border-style:dotted;
+		border-width:12px;
+		border-left:hidden;
+		border-right:none;
+}
+.s1{
+	border-style:dashed;
+	border-width: thick;
+	
+}
+.s2{
+	border-style:solid;
+	
+	
+}
+.s3{
+	
+	border-style:double;
+	border-width: 2px;
+}
+.s4{
+	border-style:groove;
+	border-color:red;
+	border-width: medium;
+	
+}
+.s5{
+	border-style:ridge;
+	border-color:red;
+}
+.s6{
+	border-style:inset;
+	border-color:red;
+}
+.s7{
+	border-style:outset;
+	border-color:red;
+	border-style: double;
+}
+.s8{
+	border-style:none;
+	border-color:red;
+}
+.s9{
+	border-style:hidden;
+	border-color:red;
+	
+}

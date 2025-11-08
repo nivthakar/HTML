@@ -1,0 +1,53 @@
+body{
+	
+		background-color:lightpink;
+}
+table{
+	
+	border-style:groove;
+	border-width:12px;
+	/*margin-left:50px;
+	 margin-right:50px;
+	margin-left:50%;
+	margin-right:50%;
+	
+	margin-top:10%;
+	margin-bottom:50px;
+	*/
+	margin-top:15%;
+	margin-left:auto;
+	margin-right:auto;
+	margin-bottom:auto;
+	
+	padding-top:5%;
+	padding-left:5%;
+	padding-right:5%;
+	padding-bottom:5%;
+
+	
+	
+}
+th{
+	border-style:dotted;
+	border-width:1px;
+	font-size:50px;
+}
+td{
+	border-style:dotted;
+	border-width:1px;
+	font-size:30px;
+}
+
+p{
+	border-color:red;	
+	color:blue;
+	text-align:justify;
+	margin-top:15%;
+	margin-left:auto;
+	margin-right:auto;
+	margin-bottom:auto;
+	border-style:solid;
+	border-width:10px;
+	font-size:25px;
+	
+}

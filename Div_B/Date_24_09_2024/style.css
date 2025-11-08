@@ -1,0 +1,49 @@
+*{
+	/*background-color:black;*/
+	 /* background-image:url("img7.jpg");*/		
+	  background-repeat:no-repeat;
+	 /* background-repeat:repeat;*/
+	  background-size:50%;
+	  
+}
+div{
+		background-color:black;
+		height:150px;
+		width:150px;
+		float:left;
+}
+.d1{
+	background-color:white;
+		height:150px;
+		width:150px;
+}
+h2{
+
+
+	border-style: dashed;
+	
+}
+.b1{
+		border-style: dotted;
+		border-radius: 15%;
+		border-color: blue;
+		background-color: brown;
+		color:white;
+
+}
+.b2{
+	border-style: double;
+}
+.b3{
+	border-style: groove;
+	bor
+}
+.b4{
+	border-style:hidden;
+}
+.b5{
+	border-style:inherit;
+}
+.b6{
+	border-style: inset;
+}

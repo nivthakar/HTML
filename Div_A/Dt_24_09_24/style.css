@@ -1,0 +1,27 @@
+*{
+	background-color:orange;
+	color:white;
+}
+h1{
+	background-color:green;
+	color:yellow;
+	font-size:80px;
+	text-align:center;
+}
+p{
+	background-color:#008080;
+	font-size:200%;
+	text-align:justify;
+}
+#d1{
+	background-color:#1E90FF;
+	font-size:100px;
+	text-align:center;	
+	
+}
+.q1{
+	background-color:#4B0082;
+	font-size:50px;
+	text-align:center;
+	
+}

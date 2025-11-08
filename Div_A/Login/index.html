@@ -1,0 +1,45 @@
+<html>
+	<head>
+		<title>Login Form</title>
+		<script>
+		function check(){
+		
+			let uname=document.getElementById("uname").value;
+			let password=document.getElementById("password").value;
+			if(uname==""){
+			
+				alert("Enter your Username");
+				return false;
+			}
+			else if(password==""){
+				alert("Enter your Password");
+				return false;
+			}	
+			else{
+			
+			if(uname=="Anjali"&&password=="123"){
+			
+				window.location.href="home.html";
+				return false;
+			
+			}
+			else{
+				alert("Invalid Username & password ");
+			}
+		}
+		
+		}
+		
+		</script>
+	</head>
+	<body>
+	<form action="" method="post" onsubmit="return check();">
+	<label>Username:-</label><br>
+	<input type="text" name="uname" id="uname" size="30"><br>
+	
+	<label>Password:-</label><br>
+	<input type="password" name="password" id="password" size="30"><br><br>
+	<input type="submit" n	ame="submit" value="Submit">
+	</form>
+	</body>
+</html>

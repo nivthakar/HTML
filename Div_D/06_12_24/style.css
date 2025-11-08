@@ -1,0 +1,18 @@
+.container{
+	
+		border: 12px solid red;
+}
+.container-fluid{
+	
+		border: 12px solid blue;
+	
+}
+.container-xxl{
+		border: 12px solid green;
+}
+.row{
+	border: 12px solid green;
+}
+.col{
+	border: 12px solid green;
+}

@@ -1,0 +1,34 @@
+/*Selector */
+
+*{
+	background-color:orange;
+	color:white;
+	
+}
+h1{
+	background-color:blue;
+}
+#d1{
+	background-color:black;
+	color:white;
+}
+
+h2,h3,h4,h5,h6{
+	background-color:red;
+}
+p{
+	text-align:justify;	
+	background-color:lightgreen;
+	color:blue;
+	font-size:30px;
+}
+.p1{
+	
+		background-color:red;
+		color:orange;
+}
+.a1,.a2{
+	background-color:pink;
+	
+	
+}

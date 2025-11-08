@@ -1,0 +1,20 @@
+body{
+	
+	
+	height:60px;
+	background-color:lightblue;
+	/*background-image: linear-gradient(red, yellow);
+	background-image: conic-gradient(red, yellow, green, blue, black);*/
+	background-image: radial-gradient(red, yellow, green);
+}
+a:link{
+	
+	color:red;
+}
+a:visited{
+	color:green;
+}
+a:hover{
+	
+	color:hotpink;
+}

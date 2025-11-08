@@ -1,0 +1,22 @@
+.container-fluid{
+	border: 12px solid green;
+}
+
+.container{
+	border: 12px solid red;
+}
+.container-sm{
+	border: 12px dotted yellow;
+}
+.container-md{
+	border: 12px dotted yellow;
+}
+.container-lg{
+	border: 12px dotted yellow;
+}
+.container-xl{
+	border: 12px dotted yellow;
+}
+.container-xxl{
+	border: 12px dotted yellow;
+}

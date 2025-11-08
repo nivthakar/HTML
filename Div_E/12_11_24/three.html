@@ -1,0 +1,32 @@
+<script>
+ // Ask the user to enter the number of rows and columns
+ var rows = prompt("Enter the number of rows:"); // Get the number of rows
+ var cols = prompt("Enter the number of columns:"); // Get the number of columns
+
+ // Convert the input to integers (since prompt returns strings)
+ rows = parseInt(rows);
+ cols = parseInt(cols);
+
+ // Initialize an empty 2D array
+ var insert2D = [];
+
+ // Collect input from the user for each row and column
+	for (let i = 0; i < rows; i++) {
+   insert2D[i] = []; // Initialize each row as an empty array
+ for (let j = 0; j < cols; j++) {
+ // Ask for a number input and store it in the 2D array
+ insert2D[i][j] = prompt("Enter number for row " + (i+1) + ", column " + (j
++1));
+ }
+ }
+
+ // Output the 2D array elements
+ document.write("<h3>2D Array Output:</h3>");
+ for (let i = 0; i < rows; i++) {
+ for (let j = 0; j < cols; j++) {
+ // Display each element of the 2D array with space separation
+ document.write(insert2D[i][j] + " ");
+ }
+   document.write("<br>"); // Line break for each row
+ }
+ </script>

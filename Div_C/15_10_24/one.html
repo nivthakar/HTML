@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>HTML With jS</title>
+	<script>
+	function test(){
+	
+		let name=document.getElementById("name").value;
+		let age=document.getElementById("age").value;
+		
+			document.write("Your name is "+name+"Your age is "+age);
+		/*
+		alert(name);
+		alert(age);
+		*/
+		
+	}
+	
+	</script>
+</head>
+<body>
+	<form action="" method="POST">
+	<label>Enter your name:-</label><br>
+	<input type="text" name="name" id="name" size="35"><br><br>
+	<label>Enter your Age:-</label><br>
+	<input type="text" name="age" id="age" size="35"><br><br>
+	<button onclick="test();">Submit</button>
+	</form>
+</body>
+
+</html>
+
+
+<!--<script>
+
+
+let name=prompt("Enter your name:-");
+let age=prompt("Enter your age:-");
+
+	document.write("Your name is ",name," Your age is ",age);
+
+</script>-->

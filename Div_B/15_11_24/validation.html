@@ -1,0 +1,36 @@
+<html>
+<head>
+	<title>form</title>
+	<script>
+	function check(){
+	
+		let name=document.getElementById("name").value;
+		let surname=document.getElementById("surname").value;
+		let num=document.getElementById("num").value;
+
+		if(name=="" || surname==""|| num==""){
+			alert("These fields are Required");
+			return false;
+		}
+		document.write("Your name is "+name+"<br>");	
+		document.write("Your Suname is "+surname+"<br>");	
+		document.write("Your number "+num+"<br>");
+		return true;
+	
+	}	
+	</script>
+</head>
+<body>
+	<form action="" method="post" onsubmit="return check();">
+	<label>Name:-</label><br>
+	<input type="text" name="name" id="name"><br>
+	<label>Surname:-</label><br>
+	<input type="text" name="name" id="surname"><br><Br>
+	<label>Number:-</label><br>
+	<input type="number" name="num" id="num"><br><Br>
+	<input type="submit" name="submit" value="Submit">
+	</form>	
+	
+	
+</body>
+</html>

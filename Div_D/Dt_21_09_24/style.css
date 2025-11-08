@@ -1,0 +1,39 @@
+*{
+		background-color:#70DBDB;
+	
+}
+h1{
+		background-color:orange;
+		color:white;
+		height:100px;
+		text-align:center;	
+}
+#d1{
+		background-color:purple;
+		color:white;
+		height:100px;
+		text-align:center;
+}
+.d2{
+	
+		background-color:yellow;
+		color:white;
+		height:100px;
+		text-align:center;
+}
+h2,h3,h4,h5,h6{
+	
+	background-color:red;
+}
+.c2{
+		background-color:black;
+		color:white;
+}
+p{
+	font-size:30px;
+	text-align:justify;
+	color:white;
+}
+#a1,#a2{
+	background-color:blue;
+}

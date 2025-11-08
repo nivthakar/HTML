@@ -1,0 +1,16 @@
+.container-fluid{
+	border: solid black;
+}
+.container{
+	border: solid black;
+}
+p{
+	text-align:justify;
+
+}
+.row{
+	border: solid black;
+}
+.col{
+	border: solid black;
+}

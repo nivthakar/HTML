@@ -1,0 +1,46 @@
+*{
+	
+		background-color:lightblue;
+		color:blue;
+}
+h1{
+	background-color:purple;
+	color:white;
+}
+h1:hover{
+	background-color:green;
+	color:white;	
+	width:500px;
+	font-size:2cm;
+	
+}
+label{
+	background-color:black;
+	color:white;
+}
+label:hover{
+	background-color:yellow;
+	color:gray;
+	font-size:2cm;
+}
+a:link{
+	
+		color:red
+}
+a:visited{
+	color:blue;
+}
+a:hover{
+	color:hotpink;
+	background-color:yellow;
+}
+div{
+	background-color:green;
+	color:white;
+	padding:25px;
+	text-align:center;
+	
+}
+div:hover{
+		background-color:blue;
+}

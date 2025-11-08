@@ -1,0 +1,35 @@
+body{
+	
+	background-color:orange;
+}
+h1{
+	background-color:blue;
+	color:white;
+	height:50px;
+	width:100px;
+	text-align:center;
+	border:solid 12px;
+	
+}
+h1:hover{
+	background-color:green;
+	color:"Yellow";
+}
+
+.t1{
+	background-color:yellow;
+	width:5cm;
+	color:green;
+	padding:center;
+	margin:2cm;
+	border: solid 12px;
+	border-color:white;
+	
+}
+div{
+	border-style:dotted;
+	width:100px;
+	border-width:10px;
+	border-color:white;
+	border-text-align:center;
+}

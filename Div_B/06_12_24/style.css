@@ -1,0 +1,15 @@
+.container-fluid{
+	
+		border:12px solid red;
+}
+p{
+	text-align:justify;
+}
+
+
+.row{
+	border:12px solid red;
+}
+.col{
+	border:12px solid red;
+}

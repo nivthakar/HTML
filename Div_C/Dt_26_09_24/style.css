@@ -1,0 +1,18 @@
+*{
+	
+	/*background-color:lightblue;
+	background-image:url("img2.jpg");
+	background-repeat:no-repeat;
+	background-repeat:no-repeat;
+	background-repeat:repeat-x;
+    background-repeat:repeat-y;	*/
+	background-image:url("img2.jpg");
+	background-size:2000px;
+	background-repeat:no-repeat;
+	background-position: center top;
+}
+/*
+h2{
+	background-color:green;
+}
+*/

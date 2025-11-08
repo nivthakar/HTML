@@ -1,0 +1,26 @@
+body{
+	  /*background-color:red; 		
+	  background: rgb(0, 100, 0);
+	  background: rgba(0, 300, 0, 0.1);
+	  background-repeat:no-repeat;
+	  background-repeat:repeat-y;
+	  background-repeat:repeat-x;
+	  background-position: right top;
+	  background-position: left top;
+	   margin-right: 200px;
+	 */
+	 
+	 background-image: url("img5.jpg");
+	 background-size:1000px;
+	 background-repeat:no-repeat;
+	 background-position: center top;
+	 background-attachment: fixed;
+	/* background-attachment: scroll;*/
+	
+	 
+}
+p{
+	text-align:justify;
+	f0ont-size:25px;
+	color:blue;
+}

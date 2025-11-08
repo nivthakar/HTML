@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>HTML Form </title>
+	
+	<script>
+	function sum(){
+
+	
+		var num1=parseInt(document.getElementById("num1").value);
+		var num2=parseInt(document.getElementById("num2").value);
+		var total=num1+num2;
+		
+				document.write("Total of two values "+total);
+		
+	}
+
+	</script>
+</head>
+<body>
+<div id="Demo"></div>
+	<form action="" method="POST">
+	<label>Enter Number one:-</label><Br>
+	<input type="text" name="num1" id="num1" size="30"><br><br>
+	<label>Enter Number two:-</label><Br>
+	<input type="text" name="num2" id="num2" size="30"><br><br>
+	<button onclick="sum();">Submit</button>
+	</form>
+</body>
+</html>

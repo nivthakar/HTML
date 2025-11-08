@@ -1,0 +1,15 @@
+*{
+	background-color:orange;
+}
+h1{
+				background-color:skyblue;
+}
+h2{
+	background-color:blue;
+}
+h2:hover{
+	background-color:purple;
+	color:white;
+	width:75px;
+	font-size:76px;
+}

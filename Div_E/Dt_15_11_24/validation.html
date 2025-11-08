@@ -1,0 +1,27 @@
+<html>
+<head>	
+		<title>form</title>
+		<script>
+		function check(){
+			let name=document.getElementById("name").value;
+			let surname=document.getElementById("surname").value;
+			
+			if(name=="" ||surname==""){
+			
+				alert("Name & Surname are Required! ");
+				return false;
+			}
+		
+		}
+		</script>
+</head>
+	<body>
+		<form action="" method="post" onsubmit="retrun check();">
+		<label>Name:-</label><br>
+		<input type="name" id="name" name="name"><br><br>
+		<label>Surname:-</label><br>
+		<input type="name" id="surname" name="surname"><br><br>
+		<input type="submit" value="Submit" name="submit">
+		</form>
+	</body>
+</html>

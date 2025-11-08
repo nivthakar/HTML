@@ -1,0 +1,15 @@
+body{
+		background-color:orange;
+}
+div{
+	background-color:green;
+	
+}
+
+p {
+  border-top-style: dotted;
+  border-right-style: solid;
+  border-bottom-style: dotted;
+  border-left-style: solid;
+   border-width: thick;
+}

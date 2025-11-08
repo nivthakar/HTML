@@ -1,0 +1,19 @@
+*{
+	/*background-image:url("images/img10.jpg");*/
+	background-repeat:no-repeat;
+	background-size:250px;
+	
+}
+div{
+		
+	background-color:black;
+	float:left;
+	height:100px;
+	width:100px;
+}
+#d1{
+	height:100px;
+	width:100px;	
+	background-color:white;
+	
+}

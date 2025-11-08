@@ -1,0 +1,30 @@
+ <!DOCTYPE html>
+ <html>
+ <head>
+	<title>HTML Form with js</title>
+	<script>
+	function check(){
+	
+		let name=document.getElementById("name").value;
+		let age=document.getElementById("age").value;
+		
+
+		document.write("Your name is ",name,"<br> Your age is ",age);
+		/*	
+		alert(name);
+		alert(age);
+		*/
+	}
+	
+	</script>
+ </head>
+ <form action="" method="post">
+ <label>Enter Name:</label><Br><Br>
+ <input type="text" name="name" id="name" size="30"><br><br>
+ <label>Enter Age:</label><Br><Br>
+ <input type="text" name="age" id="age" size="30"><br><br>
+ <button onclick="check();">Submit</button>
+
+ 
+ </form>
+ </html>

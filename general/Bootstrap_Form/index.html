@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<link rel="stylesheet" href="css/bootstrap.css">
+	<link rel="stylesheet" href="style.css">
+    <title>html-form</title>
+    <h1>Form</h1>
+</head>
+<body>
+    <div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-4">
+					
+				<form action="" method="post" class="form-group">
+					<label class="form-label">Username</label><br>
+					<input type="text" class="form-control mb-2" name="uname" size="30"><br>
+					<label class="form-label">Email</label><br>
+					<input type="text" class=" form-control" name="email" size="30"><br>
+					<label class="form-label">Gender</label>
+					<input type="radio" name="gender" class="form-check-input" value="Male">Male
+					<input type="radio" name="gender" class="form-check-input" value="Female">Female<br><br>
+					<label class="form-label">Hobby</label>
+					<input type="checkbox" name="hobby" class="form-check-input" value="Cricket">Cricket
+					<input type="checkbox" name="hobby" class="form-check-input" value="Playing game">Games
+					<input type="checkbox" name="hobby" class="form-check-input" value="reading">Reading
+					<input type="checkbox" name="hobby" class="form-check-input" value="search">Searching<br><br>
+					
+					<label class="form-label">City</label>
+					<select name="city" class="btn btn-secondary dropdown-toggle">
+					<option class="dropdown-menu">Select your City</option>
+					<option class="dropdown-menu">Rajkot</option>
+					<option class="dropdown-item">Ahmedabad</option>
+					<option class="dropdown-item">Jamanagar</option>
+					<option class="dropdown-item">Jetpur</option>
+					<option class="dropdown-item">Junagadh</option>
+					</select><br>
+					
+					
+					<label class="form-label">Password</label><br>
+					<input type="password" name="uname" class="form-control mb-2" size="30"><br><br>
+					<button class="btn bg-success text-white" type="submit">Submit</button>		
+					<button class="btn bg-danger text-white" type="reset">Reset</button>		
+				</form>
+					
+			</div>
+		
+		</div>
+	</div>
+</body>
+</html>
